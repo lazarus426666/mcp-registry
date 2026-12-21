@@ -1,0 +1,17 @@
+name: toolshield-audit
+type: remote
+meta:
+  category: security
+  tags:
+    - security
+    - code-analysis
+    - static-analysis
+    - audit
+    - remote
+about:
+  title: ToolShield Audit
+  description: Static security audit and taint scanner for MCP servers and JavaScript/Python code, with npm npx usage and hosted audits.
+  icon: https://app.toolshield-audit.workers.dev/favicon.ico
+remote:
+  transport_type: streamable-http
+  url: https://app.toolshield-audit.workers.dev/mcp
