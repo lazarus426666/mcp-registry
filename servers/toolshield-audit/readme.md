@@ -1,1 +1,1 @@
-Docs: https://toolshield.ai
+Docs: https://app.toolshield-audit.workers.dev
