@@ -1,16 +1,17 @@
 name: toolshield-audit
 type: remote
+dynamic:
+  tools: true
 meta:
   category: security
   tags:
     - security
-    - scanning
-    - github
+    - auditing
     - remote
 about:
   title: ToolShield Audit
-  description: Remote MCP security scanner for tool schemas, agent rules, and GitHub repos.
-  icon: "https://www.google.com/s2/favicons?domain=app.toolshield-audit.workers.dev&sz=64"
+  description: Static security audit for MCP servers: prompt injection, capability overreach, secret exposure and config risk; SARIF + CI gate output. Free tier, $9 per 5 deep audits.
+  icon: https://www.google.com/s2/favicons?domain=toolshield.ai&sz=64
 remote:
   transport_type: streamable-http
   url: https://app.toolshield-audit.workers.dev/mcp
