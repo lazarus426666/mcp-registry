@@ -11,7 +11,7 @@ meta:
 about:
   title: ToolShield Audit
   description: Static security audit for MCP servers: prompt injection, capability overreach, secret exposure and config risk; SARIF + CI gate output. Free tier, $9 per 5 deep audits.
-  icon: https://www.google.com/s2/favicons?domain=toolshield.ai&sz=64
+  icon: https://www.google.com/s2/favicons?domain=app.toolshield-audit.workers.dev&sz=64
 remote:
   transport_type: streamable-http
   url: https://app.toolshield-audit.workers.dev/mcp
